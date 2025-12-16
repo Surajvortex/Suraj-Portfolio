@@ -54,7 +54,7 @@ const About: React.FC = () => {
           {/* Chart Content */}
           <div className="h-[450px] w-full bg-white rounded-[2rem] p-8 border border-green-dark/5 shadow-xl shadow-green-dark/5 flex flex-col">
             <h3 className="text-2xl font-serif text-green-dark mb-8 flex-shrink-0">Top Technical Skills</h3>
-            <div className="flex-1 min-h-0 w-full">
+            <div className="flex-1 min-h-[200px] w-full">
               <ResponsiveContainer width="100%" height="100%">
                 <BarChart data={chartData} layout="vertical" margin={{ top: 5, right: 30, left: 40, bottom: 5 }}>
                   <XAxis type="number" hide domain={[0, 100]} />
